@@ -5,9 +5,9 @@ This guide provides step-by-step instructions for deploying a React application 
 
 ## Prerequisites
 
-- **AWS Account:** Ensure you have an AWS account with access to the S3 service.
-- **AWS CLI Installed:** Make sure the AWS Command Line Interface (CLI) is installed and configured.
-- **React Project:** Have a React project ready for deployment.
+- AWS Account: Ensure you have an AWS account with access to the S3 service.
+- AWS CLI Installed: Make sure the AWS Command Line Interface (CLI) is installed and configured.
+- React Project: Have a React project ready for deployment.
 
 ## Steps to Deploy
 
@@ -15,8 +15,8 @@ This guide provides step-by-step instructions for deploying a React application 
 
 Navigate to your React project directory in the terminal and run:
 
-```bash
-npm run build```
+
+npm run build
 ```
 
 This command creates a `build` directory containing the static files for your application.
