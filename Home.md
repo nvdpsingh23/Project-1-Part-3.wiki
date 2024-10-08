@@ -16,7 +16,7 @@ This guide provides step-by-step instructions for deploying a React application 
 Navigate to your React project directory in the terminal and run:
 
 ```bash
-npm run build
+npm run build```
 ```
 
 This command creates a `build` directory containing the static files for your application.
