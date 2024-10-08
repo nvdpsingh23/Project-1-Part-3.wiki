@@ -103,3 +103,8 @@ Solution: Try using a different, unique bucket name.
 Issue: You may encounter a permissions error when trying to upload files or access the website.
 
 Solution: Ensure that your bucket policy is correctly set to allow public read access and that your AWS IAM user has sufficient permissions to perform S3 operations.
+
+### 11. Special Issues
+[Special Issue 2.pdf](https://github.com/user-attachments/files/17290951/Special.Issue.2.pdf)
+
+
