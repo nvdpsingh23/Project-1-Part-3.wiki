@@ -77,12 +77,12 @@ http://startup-aws-react-application.amazonaws.com
 
 To use a custom domain for your application, configure your domain registrar or use Amazon Route 53 to point your domain to the S3 bucket.
 
-### YouTube Resources
+### 8. YouTube Resources
 ```
 https://www.youtube.com/watch?v=H-qjiZ_AGKg
 ```
 
-### Here are some screenshots from the deployment process:
+### 9. Here are some screenshots from the deployment process:
 
 <img width="1440" alt="Screenshot 2024-10-08 at 1 49 33 AM" src="https://github.com/user-attachments/assets/d3be55fa-18e9-41d5-81ac-dd790a7a7ada">
 <img width="1440" alt="Screenshot 2024-10-08 at 1 50 17 AM" src="https://github.com/user-attachments/assets/830cc8d5-048e-4dfd-a06d-932352e251a5">
@@ -93,7 +93,7 @@ https://www.youtube.com/watch?v=H-qjiZ_AGKg
 <img width="1440" alt="Screenshot 2024-10-08 at 1 54 37 AM" src="https://github.com/user-attachments/assets/e58967fd-f218-4468-ae0e-a5ea9689ab9f">
 
 
-### Issues Faced
+### 10. Issues Faced
 1. Bucket Name Already Exists
 Issue: If you receive an error stating that the bucket name already exists, it means that the name you chose is already in use globally by another AWS user.
 
